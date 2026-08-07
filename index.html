@@ -1,1 +1,119 @@
-nis, kangen
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name – Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">Your Name</div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Hi, I'm Your Name.</h1>
+          <p class="lead">I build clean, accessible websites and web apps — front-end + a bit of backend. I love working on thoughtful interfaces and performant experiences.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#projects">View projects</a>
+            <a class="btn outline" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <!-- Replace with your photo or illustration -->
+          <div class="avatar" aria-hidden="true">Y</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>About me</h2>
+      <p>Short paragraph about you — who you are, what you do, and what you're looking for. Keep it 2–4 sentences.</p>
+      <ul class="skills">
+        <li>HTML &amp; CSS</li>
+        <li>JavaScript / TypeScript</li>
+        <li>React / Vue</li>
+        <li>Node.js / Express</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="projects container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-eyebrow">Web App</div>
+          <h3>Project One</h3>
+          <p>Short project description. What it does and a highlight of the tech used.</p>
+          <div class="project-tags">
+            <span>React</span><span>API</span>
+          </div>
+          <a class="card-link" href="#" target="_blank" rel="noopener">View →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-eyebrow">Website</div>
+          <h3>Project Two</h3>
+          <p>Short project description. Showcases responsive design and accessibility.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span>
+          </div>
+          <a class="card-link" href="#" target="_blank" rel="noopener">View →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-eyebrow">Tool</div>
+          <h3>Project Three</h3>
+          <p>Short project description. Focus on performance or tooling you built.</p>
+          <div class="project-tags">
+            <span>Node</span><span>CLI</span>
+          </div>
+          <a class="card-link" href="#" target="_blank" rel="noopener">View →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact</h2>
+      <p>Interested in working together? Send a message or email me at <a href="mailto:you@example.com">you@example.com</a>.</p>
+      <form class="contact-form" action="#" method="post" onsubmit="alert('Replace this with your form handler'); return false;">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button class="btn primary" type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name — Built with care.</p>
+    </div>
+  </footer>
+
+  <script>
+    // small script for dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
